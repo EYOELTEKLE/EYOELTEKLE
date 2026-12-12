@@ -11,7 +11,7 @@
 💗 I am passionate about web dev, AI , Software Development, Soccer and Gaming.
 
 ## Portfolio
-<a href="https://portfolio-802pz4ehf-eyoeltekles-projects.vercel.app/">Link</a>
+<a href="https://portfolio-lilac-xi-42.vercel.app/">Link</a>
 
 ## ![](https://komarev.com/ghpvc/?username=EYOELTEKLE&label=PROFILE+VIEWS)
 
